@@ -1,0 +1,13 @@
+### Post request to create patient
+POST http://localhost:4004/api/patients
+Content-Type: application/json
+
+{
+  "name": "John Doe 9",
+  "email": "test799@gmail.com",
+  "address": "124-drf-sdse",
+  "dateOfBirth": "1999-09-07",
+  "registeredDate": "2026-02-12"
+}
+
+###            

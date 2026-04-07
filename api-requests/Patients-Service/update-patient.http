@@ -1,0 +1,12 @@
+### Update the patient details
+PUT http://localhost:4004/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "name": "John Doe223",
+  "email": "test-1@gmail3.com",
+  "address": "124-drf-sdse",
+  "dateOfBirth": "1989-09-07"
+}
+
+###
